@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "VAL_SCORE: 0.108114\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK."
+    }
+  ]
+}

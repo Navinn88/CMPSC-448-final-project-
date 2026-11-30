@@ -1,0 +1,44 @@
+{
+  "rounds": 5,
+  "approved": true,
+  "log": [
+    {
+      "pm_spec": "# PM Spec: Spaceship Titanic\n\n## 1. Task\nBinary classification. For each test passenger (about 1,739 rows), predict `Transported` (True/False: sent to the alternate dimension) from personal, ticket-style, cabin, and spending records. Train has 6,954 labelled rows, with a roughly 50/50 class balance.\n\n## 2. Metric\n- **Accuracy** (higher is better).\n- Predict **hard labels** (True/False), not probabilities. Threshold probabilities at 0.5 for the final output.\n- Report **VAL_SCORE** as 5-fold stratified CV accuracy on train. Treat differences under about 0.5 pp as noise.\n\n## 3. Submission format\n- CSV with exactly two columns: `PassengerId,Transported`.\n- Keep `PassengerId` as the string ID from test.csv, in the original test order, with 1,739 rows.\n- `Transported` must be the literal strings `True` or `False`.\n- Do not use PassengerId as a feature. Use it only to derive `group` and `group_size`.\n\n## 4. Data pitfalls\n- **Group structure:** `PassengerId = gggg_pp`. Passengers in the same group `gggg` often share a fate. Derive `group` and `group_size`. Group-level label means are a strong signal, but compute them only from training folds (out-of-fold) to avoid leakage.\n- **Cabin:** split into `deck`, `num`, `side`. Passengers sharing a cabin often share fate. Cabin is high-cardinality (about 5,455 unique values), so use `deck`/`side` directly and out-of-fold target encoding for cabin.\n- **Name:** use only `Name` to derive `surname` for family grouping. Do not use first names as features. Drop the raw Name.\n- **Missing values:** about 2\u20132.5% per column. Add a missing indicator for each column. Impute numerics with the median and categoricals with the mode, both fit on training folds only.\n- **Spending columns** (RoomService, FoodCourt, ShoppingMall, Spa, VRDeck): heavily skewed and zero-inflated. Use `log1p`. Also add `total_spend = sum` and `no_spend = (total == 0)`.\n- **CryoSleep** is a strong signal. Passengers in cryosleep typically have zero spend, so use this as a consistency check: flag rows where CryoSleep=True but spend>0.\n- **Leakage:** fit all encoders and imputers inside CV folds. Never fit on validation data.\n\n## 5. Improvement roadmap (ordered, each \u2264 ~60 s)\n1. **Baseline:** Logistic regression on one-hot HomePlanet, CryoSleep, Destination, VIP, deck, side, and log1p spend columns, with median-imputed Age and mode-imputed categoricals. Use a Pipeline with StandardScaler. Record 5-fold CV accuracy as the reference.\n2. **Feature engineering:** add `group`, `group_size`, `is_alone`, `surname` family size, `total_spend`, `no_spend`, `cryo_spend_conflict`, missing indicators, and out-of-fold target encoding of `group` (excluding the row itself) and `Cabin`. Rerun the logistic regression to measure the gain.\n3. **Stronger single model:** HistGradientBoostingClassifier (max_iter\u2248300, learning_rate\u22480.05, early stopping) on the engineered features. Native categorical support is fine. Compare against the baseline. LightGBM or XGBoost only if importable.\n4. **Diverse second model + ensemble:** ExtraTreesClassifier (n_estimators\u2248500, min_samples_leaf\u22482) or RandomForest. Average predicted probabilities with HGB and logistic regression (equal weights first). Check whether the blend beats the best single model by more than noise.\n5. **Light tuning:** randomized search of about 20 configs over HGB (learning_rate, max_leaf_nodes, min_samples_leaf, l2_regularization) using 5-fold CV. Keep the search under 60 s. Refit the best config on the full train set.\n6. **Final:** fit the chosen ensemble on all of train, predict test with a 0.5 threshold, and write `submission.csv` in the required format. Verify row count and ID alignment before finishing.\n\nKeep the full pipeline under 4 minutes end to end. Log VAL_SCORE for each experiment so they can be compared."
+    },
+    {
+      "run_ok": true,
+      "output": "Fold accuracies: [0.7829 0.7858 0.78   0.7829 0.759 ]\nVAL_SCORE: 0.778111\nRows written: 1739; elapsed 0.5s",
+      "format": "Submission format OK.",
+      "val_score": 0.778111,
+      "pm_review": "DECISION: REVISE\n1. Attempt 1 is below the minimum of 3, so this round must be a revision. The script ran cleanly, the submission format is valid, and the baseline VAL_SCORE of 0.7781 is the reference to beat.\n2. Feature engineering from roadmap step 2 is not done yet. Add these columns in `prep`, computed from the raw data without fitting any statistics:\n   - `group` = PassengerId split on `_`, first part; `group_size` = count of rows per group across train+test combined; `is_alone` = group_size == 1.\n   - `surname` from Name (last token), with `family_size` = count of that surname across train+test combined. Do not use first names. Drop raw Name.\n   - `total_spend` = sum of the five raw spend columns (NaN-aware), `no_spend` = (total == 0), and `cryo_spend_conflict` = (CryoSleep == True) & (total_spend > 0).\n3. Add out-of-fold target encoding inside each CV fold, fit on the training fold only: `group` (leave-one-out for the row itself) and `Cabin` (raw cabin string, smoothed mean). Apply the fitted mapping to the validation fold and to test. Wrap this in a custom transformer or compute it inside a manual fold loop so no validation labels leak.\n4. Rerun the same logistic regression with these features and report VAL_SCORE. Keep the change only if it beats 0.7781 by more than about 0.5 pp; otherwise revert and note it.\n5. Next round (after step 4), move to HistGradientBoostingClassifier (max_iter\u2248300, learning_rate\u22480.05, early stopping on) using the engineered features with native categoricals for deck, side, HomePlanet, and Destination. Log its VAL_SCORE against the logistic regression."
+    },
+    {
+      "run_ok": true,
+      "output": "",
+      "format": "submission.csv was not created.",
+      "val_score": null,
+      "pm_review": "DECISION: REVISE\n\n1. **Fix the broken script first.** `build_features` is cut off after the `te_group` line, so `te_cabin` is never computed and nothing returns. There is no CV loop, no model fit, and no `submission.csv`. Finish the function and return `Xtr` and `Xap`. Then add a 5-fold stratified CV loop that fits the imputers, scalers, and target encoders inside each fold, reports VAL_SCORE, and fits on all of train to write `submission.csv` with `PassengerId,Transported`, 1,739 rows, and literal `True`/`False` values.\n\n2. **Replace the leave-one-out `te_group` on training rows.** Using `(group_sum - y_i) / (group_count - 1)` leaks the label. Within a group, rows with y=1 get a slightly lower encoding than rows with y=0, so the model can learn that artifact and CV accuracy will be inflated. Compute `te_group` and `te_cabin` out-of-fold instead: split the training fold into inner K-folds, encode each inner fold from the other inner folds, and map the outer validation fold using the full outer training fold. Keep smoothing with `SMOOTH_M`.\n\n3. **Add `te_cabin` as specified.** Do this with the same inner out-of-fold scheme. Cabin has about 5,455 unique values, so the smoothing is needed. Then rerun the logistic regression with the engineered set and log both the baseline and the engineered VAL_SCORE. Keep the feature only if the gain is above the 0.5 pp margin.\n\n4. **Then move to HistGradientB"
+    },
+    {
+      "run_ok": true,
+      "output": "",
+      "format": "submission.csv was not created.",
+      "val_score": null,
+      "pm_review": "DECISION: REVISE\n\n1. The"
+    },
+    {
+      "run_ok": true,
+      "output": "Fold 1 done (3.1s)\nFold 2 done (3.8s)\nFold 3 done (4.6s)\nFold 4 done (5.2s)\nFold 5 done (6.0s)\nCV accuracy base_lr: 0.778113\nCV accuracy eng_lr: 0.771786\nCV accuracy hgb: 0.801122\nCV accuracy blend: 0.801553\nEngineered LR gain over baseline: -0.0063 -> keep=False\nChosen model: hgb\nVAL_SCORE: 0.801122\nRows written: 1739; elapsed 6.7s",
+      "format": "Submission format OK.",
+      "val_score": 0.801122,
+      "pm_review": ""
+    },
+    {
+      "run_ok": true,
+      "output": "Folds prepared (0.3s)\nBest HGB config: {'learning_rate': 0.03, 'max_leaf_nodes': 15, 'min_samples_leaf': 20, 'l2_regularization': 1.0} (search OOF acc 0.802847) (96.4s)\nCV accuracy base_lr: 0.778113\nCV accuracy hgb: 0.802847\nCV accuracy et: 0.796376\nCV accuracy blend: 0.801984\nChosen model: hgb\nVAL_SCORE: 0.802847\nRows written: 1739; elapsed 110.6s",
+      "format": "Submission format OK.",
+      "val_score": 0.802847,
+      "pm_review": "DECISION: APPROVE\nThe roadmap ideas (feature engineering, a stronger HGB model, the ExtraTrees blend, and a randomized HGB search) have all been tried, and the latest 0.8028 is only about 0.2 pp above the prior best of 0.8011, which is within noise. The submission is valid and the pipeline runs in about 110 s."
+    }
+  ]
+}

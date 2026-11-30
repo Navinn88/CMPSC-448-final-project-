@@ -1,0 +1,47 @@
+{
+  "rounds": 7,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "Ridge CV RMSLE: 0.16004\nHGB CV RMSLE:   0.13757\nBlend CV RMSLE: 0.13611\nVAL_SCORE: 0.136110\nsubmission.csv written with shape (292, 2)",
+      "format": "Submission format OK.",
+      "val_score": 0.13611
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge alpha=3.0: CV RMSLE 0.16250\nRidge alpha=10.0: CV RMSLE 0.16004\nRidge alpha=30.0: CV RMSLE 0.15634\nRidge CV RMSLE: 0.15634\nHGB CV RMSLE:   0.13757\nET CV RMSLE:    0.14446\nBlend weights (ridge, hgb, et): [0.2 0.5 0.3]\nBlend CV RMSLE: 0.13134\nVAL_SCORE: 0.131339\nsubmission.csv written with shape (292, 2)",
+      "format": "Submission format OK.",
+      "val_score": 0.131339
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge alpha=10.0: CV RMSLE 0.16004\nRidge alpha=30.0: CV RMSLE 0.15634\nRidge alpha=100.0: CV RMSLE 0.15029\nRidge alpha=300.0: CV RMSLE 0.14432\nRidge CV RMSLE: 0.14432 (alpha=300.0)\nHGB CV RMSLE:   0.13766\nET CV RMSLE:    0.14446\nBlend weights (ridge, hgb, et): [0.3 0.5 0.2]\nBlend CV RMSLE: 0.13110\nVAL_SCORE: 0.131104\nsubmission.csv written with shape (292, 2)",
+      "format": "Submission format OK.",
+      "val_score": 0.131104
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge alpha=100.0: CV RMSLE 0.15029\nRidge alpha=300.0: CV RMSLE 0.14432\nRidge alpha=1000.0: CV RMSLE 0.14346\nRidge alpha=3000.0: CV RMSLE 0.15779\nRidge CV RMSLE: 0.14346 (alpha=1000.0)\nHGB CV RMSLE:   0.13757\nET CV RMSLE:    0.14446\nBlend weights (ridge, hgb, et): [0.4 0.5 0.1]\nBlend CV RMSLE: 0.13185\nVAL_SCORE: 0.131855\nsubmission.csv written with shape (292, 2)",
+      "format": "Submission format OK.",
+      "val_score": 0.131855
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge alpha=100.0: CV RMSLE 0.15046\nRidge alpha=300.0: CV RMSLE 0.14467\nRidge alpha=1000.0: CV RMSLE 0.14390\nRidge CV RMSLE: 0.14390 (alpha=1000.0)\nHGB CV RMSLE:   0.13903\nET CV RMSLE:    0.14524\nBlend weights (ridge, hgb, et): [0.4 0.5 0.1]\nBlend CV RMSLE: 0.13298\nVAL_SCORE: 0.132982\nsubmission.csv written with shape (292, 2)",
+      "format": "Submission format OK.",
+      "val_score": 0.132982
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge alpha=100.0: CV RMSLE 0.15029\nRidge alpha=300.0: CV RMSLE 0.14432\nRidge alpha=1000.0: CV RMSLE 0.14346\nRidge alpha=3000.0: CV RMSLE 0.15779\nRidge CV RMSLE: 0.14346 (alpha=1000.0)\nHGB CV RMSLE:   0.13757\nET CV RMSLE:    0.14446\nBlend weights (ridge, hgb, et): [0.4 0.5 0.1]\nBlend CV RMSLE: 0.13185\nVAL_SCORE: 0.131855\nsubmission.csv written with shape (292, 2)",
+      "format": "Submission format OK.",
+      "val_score": 0.131855
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge alpha=10.0: CV RMSLE 0.16004\nRidge alpha=30.0: CV RMSLE 0.15634\nRidge alpha=100.0: CV RMSLE 0.15029\nRidge alpha=300.0: CV RMSLE 0.14432\nRidge CV RMSLE: 0.14432 (alpha=300.0)\nHGB CV RMSLE:   0.13766\nET CV RMSLE:    0.14446\nBlend weights (ridge, hgb, et): [0.3 0.5 0.2]\nBlend CV RMSLE: 0.13110\nVAL_SCORE: 0.131104\nsubmission.csv written with shape (292, 2)",
+      "format": "Submission format OK.",
+      "val_score": 0.131104
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "rounds": 7,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "rf CV accuracy: 0.8118 (+/- 0.0140)\nhgb CV accuracy: 0.8132 (+/- 0.0125)\nBest model: hgb\nVAL_SCORE: 0.813237\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.813237
+    },
+    {
+      "run_ok": true,
+      "output": "rf CV accuracy: 0.8104 (+/- 0.0191)\nhgb CV accuracy: 0.8132 (+/- 0.0067)\nensemble CV accuracy: 0.8132 (+/- 0.0142)\nBest model: hgb\nVAL_SCORE: 0.813218\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.813218
+    },
+    {
+      "run_ok": true,
+      "output": "hgb tuned params: {'min_samples_leaf': 10, 'max_iter': 150, 'max_depth': 5, 'learning_rate': 0.05, 'l2_regularization': 0.0}\nhgb tuned CV accuracy: 0.8244\nlr CV accuracy: 0.8020 (+/- 0.0179)\nrf CV accuracy: 0.8104 (+/- 0.0191)\nensemble CV accuracy: 0.8188 (+/- 0.0103)\nBest model: hgb_tuned\nVAL_SCORE: 0.824416\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.824416
+    },
+    {
+      "run_ok": true,
+      "output": "outer fold 0: tuned HGB acc=0.7972 params={'min_samples_leaf': 10, 'max_iter': 200, 'max_depth': 2, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 1: tuned HGB acc=0.8112 params={'min_samples_leaf': 40, 'max_iter': 300, 'max_depth': 3, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 2: tuned HGB acc=0.8169 params={'min_samples_leaf': 10, 'max_iter': 150, 'max_depth': 5, 'learning_rate': 0.05, 'l2_regularization': 0.0}\nouter fold 3: tuned HGB acc=0.8310 params={'min_samples_leaf': 15, 'max_iter': 300, 'max_depth': 2, 'learning_rate': 0.1, 'l2_regularization': 2.0}\nouter fold 4: tuned HGB acc=0.8099 params={'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nnested tuned HGB CV accuracy: 0.8132 (+/- 0.0110)\nfinal tuned params: {'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nVAL_SCORE: 0.813228\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.813228
+    },
+    {
+      "run_ok": true,
+      "output": "outer fold 0: hgb=0.7972 ensemble=0.8112 params={'min_samples_leaf': 10, 'max_iter': 200, 'max_depth': 2, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 1: hgb=0.8112 ensemble=0.8182 params={'min_samples_leaf': 40, 'max_iter': 300, 'max_depth': 3, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 2: hgb=0.8169 ensemble=0.8310 params={'min_samples_leaf': 10, 'max_iter': 150, 'max_depth': 5, 'learning_rate': 0.05, 'l2_regularization': 0.0}\nouter fold 3: hgb=0.8310 ensemble=0.8310 params={'min_samples_leaf': 15, 'max_iter': 300, 'max_depth': 2, 'learning_rate': 0.1, 'l2_regularization': 2.0}\nouter fold 4: hgb=0.8099 ensemble=0.8099 params={'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nnested tuned HGB accuracy: 0.8132 (+/- 0.0110)\nnested ensemble accuracy:  0.8202 (+/- 0.0092)\nfinal tuned params: {'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nchosen model: ensemble\nVAL_SCORE: 0.820240\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.82024
+    },
+    {
+      "run_ok": true,
+      "output": "outer fold 0: hgb=0.7972 ensemble=0.8112 params={'min_samples_leaf': 10, 'max_iter': 200, 'max_depth': 2, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 1: hgb=0.8112 ensemble=0.8182 params={'min_samples_leaf': 40, 'max_iter': 300, 'max_depth': 3, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 2: hgb=0.8169 ensemble=0.8310 params={'min_samples_leaf': 10, 'max_iter': 150, 'max_depth': 5, 'learning_rate': 0.05, 'l2_regularization': 0.0}\nouter fold 3: hgb=0.8310 ensemble=0.8380 params={'min_samples_leaf': 15, 'max_iter': 300, 'max_depth': 2, 'learning_rate': 0.1, 'l2_regularization': 2.0}\nouter fold 4: hgb=0.8099 ensemble=0.7958 params={'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nnested tuned HGB accuracy: 0.8132 (+/- 0.0110)\nnested ensemble accuracy:  0.8188 (+/- 0.0149)\nfinal tuned params: {'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nchosen model: ensemble\nVAL_SCORE: 0.818832\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.818832
+    },
+    {
+      "run_ok": true,
+      "output": "outer fold 0: hgb=0.7972 ensemble=0.8112 params={'min_samples_leaf': 10, 'max_iter': 200, 'max_depth': 2, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 1: hgb=0.8112 ensemble=0.8182 params={'min_samples_leaf': 40, 'max_iter': 300, 'max_depth': 3, 'learning_rate': 0.05, 'l2_regularization': 2.0}\nouter fold 2: hgb=0.8169 ensemble=0.8310 params={'min_samples_leaf': 10, 'max_iter': 150, 'max_depth': 5, 'learning_rate': 0.05, 'l2_regularization': 0.0}\nouter fold 3: hgb=0.8310 ensemble=0.8310 params={'min_samples_leaf': 15, 'max_iter': 300, 'max_depth': 2, 'learning_rate': 0.1, 'l2_regularization': 2.0}\nouter fold 4: hgb=0.8099 ensemble=0.8099 params={'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nnested tuned HGB accuracy: 0.8132 (+/- 0.0110)\nnested ensemble accuracy:  0.8202 (+/- 0.0092)\nfinal tuned params: {'min_samples_leaf': 20, 'max_iter': 150, 'max_depth': None, 'learning_rate': 0.03, 'l2_regularization': 1.0}\nchosen model: ensemble\nVAL_SCORE: 0.820240\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.82024
+    }
+  ]
+}

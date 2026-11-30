@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "CV accuracy HGB: 0.8113\nCV accuracy RF : 0.8011\nCV accuracy ENS: 0.8126\nSelected: ens\nVAL_SCORE: 0.812625\nWrote submission.csv with 1739 rows in 27.8s",
+      "format": "Submission format OK."
+    }
+  ]
+}

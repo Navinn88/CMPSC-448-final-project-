@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "Ridge CV RMSLE: 0.14573\nHGB CV RMSLE:   0.13753\nVAL_SCORE: 0.132154\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK."
+    }
+  ]
+}

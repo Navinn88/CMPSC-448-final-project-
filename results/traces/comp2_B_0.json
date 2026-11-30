@@ -1,0 +1,41 @@
+{
+  "rounds": 6,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8095 0.803  0.7987 0.8196 0.805 ]\nVAL_SCORE: 0.80716\nWrote submission.csv with 1739 rows in 21.9s",
+      "format": "Submission format OK.",
+      "val_score": 0.80716
+    },
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8124 0.8116 0.8016 0.8152 0.8014]\nVAL_SCORE: 0.80845\nWrote submission.csv with 1739 rows in 35.0s",
+      "format": "Submission format OK.",
+      "val_score": 0.80845
+    },
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8037 0.8116 0.8023 0.8131 0.7964]\nVAL_SCORE: 0.80543\nWrote submission.csv with 1739 rows in 47.3s",
+      "format": "Submission format OK.",
+      "val_score": 0.80543
+    },
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8109 0.8138 0.8037 0.8109 0.8058]\nVAL_SCORE: 0.80903\nWrote submission.csv with 1739 rows in 56.5s",
+      "format": "Submission format OK.",
+      "val_score": 0.80903
+    },
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8145 0.8138 0.7958 0.8081 0.7993]\nVAL_SCORE: 0.80630\nWrote submission.csv with 1739 rows in 53.7s",
+      "format": "Submission format OK.",
+      "val_score": 0.8063
+    },
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8109 0.8138 0.8037 0.8109 0.8058]\nVAL_SCORE: 0.80903\nWrote submission.csv with 1739 rows in 42.8s",
+      "format": "Submission format OK.",
+      "val_score": 0.80903
+    }
+  ]
+}

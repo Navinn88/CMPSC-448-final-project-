@@ -1,0 +1,47 @@
+{
+  "rounds": 7,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "rf CV accuracy: 0.8328 (+/- 0.0236)\nhgb CV accuracy: 0.8483 (+/- 0.0255)\nBest model: hgb\nVAL_SCORE: 0.848281\nSubmission written: (179, 2) ['PassengerId', 'Survived']",
+      "format": "Submission format OK.",
+      "val_score": 0.848281
+    },
+    {
+      "run_ok": true,
+      "output": "Best HGB params: {'min_samples_leaf': 10, 'max_iter': 200, 'max_depth': 3, 'learning_rate': 0.05, 'l2_regularization': 2.0} CV acc: 0.8399\nhgb_tuned CV accuracy: 0.8399 (+/- 0.0225)\nensemble CV accuracy: 0.8356 (+/- 0.0305)\nBest model: hgb_tuned\nVAL_SCORE: 0.839870\nSubmission written: (179, 2) ['PassengerId', 'Survived']",
+      "format": "Submission format OK.",
+      "val_score": 0.83987
+    },
+    {
+      "run_ok": true,
+      "output": "HGB baseline features CV acc: 0.8399\nHGB + new features CV acc:    0.8319\nReverting to baseline features.\nVAL_SCORE: 0.839890\nSubmission written: (179, 2) ['PassengerId', 'Survived']",
+      "format": "Submission format OK.",
+      "val_score": 0.83989
+    },
+    {
+      "run_ok": true,
+      "output": "HGB all features CV acc:              0.8399\nHGB without TicketPrefix CV acc:      0.8366\nUsing all features.\nVAL_SCORE: 0.839890\nSubmission written: (179, 2) ['PassengerId', 'Survived']",
+      "format": "Submission format OK.",
+      "val_score": 0.83989
+    },
+    {
+      "run_ok": true,
+      "output": "hgb CV accuracy: 0.8399 (+/- 0.0299)\nextra_trees CV accuracy: 0.8361 (+/- 0.0336)\nlogreg CV accuracy: 0.8099 (+/- 0.0325)\nBest model: hgb\nVAL_SCORE: 0.839890\nSubmission written: (179, 2) ['PassengerId', 'Survived']",
+      "format": "Submission format OK.",
+      "val_score": 0.83989
+    },
+    {
+      "run_ok": true,
+      "output": "single HGB CV acc: 0.8399\nHGB seed bag CV acc: 0.8404\nUsing: seed bag\nVAL_SCORE: 0.840372\nSubmission written: (179, 2) ['PassengerId', 'Survived']",
+      "format": "Submission format OK.",
+      "val_score": 0.840372
+    },
+    {
+      "run_ok": true,
+      "output": "HGB seed bag CV acc: 0.8404\nVAL_SCORE: 0.840372\nSubmission written: (179, 2) ['PassengerId', 'Survived']",
+      "format": "Submission format OK.",
+      "val_score": 0.840372
+    }
+  ]
+}

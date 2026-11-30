@@ -1,0 +1,47 @@
+{
+  "rounds": 7,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "Ridge-only CV RMSLE: 0.13884\nHGB-only CV RMSLE: 0.13113\nVAL_SCORE: 0.125807\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.125807
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge-only CV RMSLE: 0.13924\nHGB-only CV RMSLE: 0.13113\nET-only CV RMSLE: 0.13892\nVAL_SCORE: 0.126761\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.126761
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge-only CV RMSLE: 0.13884\nHGB-only CV RMSLE: 0.13113\nBest Ridge weight: 0.40\nVAL_SCORE: 0.125362\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.125362
+    },
+    {
+      "run_ok": false,
+      "output": "TIMEOUT after 300s",
+      "format": "submission.csv was not created.",
+      "val_score": null
+    },
+    {
+      "run_ok": true,
+      "output": "HGB cfg {'lr': 0.03, 'iters': 800, 'leaves': 15, 'msl': 15, 'l2': 1.0} -> CV RMSLE 0.13113  (t=63s)\nHGB cfg {'lr': 0.03, 'iters': 600, 'leaves': 7, 'msl': 15, 'l2': 1.0} -> CV RMSLE 0.12986  (t=86s)\nHGB cfg {'lr': 0.05, 'iters': 500, 'leaves': 15, 'msl': 10, 'l2': 1.0} -> CV RMSLE 0.13073  (t=126s)\nSearch time budget reached; stopping search.\nBest HGB cfg: {'lr': 0.03, 'iters': 600, 'leaves': 7, 'msl': 15, 'l2': 1.0} 0.12986\nRidge-only CV RMSLE: 0.13884\nBest Ridge weight: 0.35\nVAL_SCORE: 0.125612\nsubmission.csv written with 292 rows\nTotal runtime: 132s",
+      "format": "Submission format OK.",
+      "val_score": 0.125612
+    },
+    {
+      "run_ok": true,
+      "output": "Ridge-only CV RMSLE: 0.13884\nLasso-only CV RMSLE: 0.13434\nHGB-only CV RMSLE: 0.13113\nBest blend weights (Ridge, Lasso, HGB): [0.   0.45 0.55]\nVAL_SCORE: 0.123918\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.123918
+    },
+    {
+      "run_ok": true,
+      "output": "Lasso-only CV RMSLE: 0.13434\nHGB-only CV RMSLE: 0.13113\nBest blend weights (Lasso, HGB): [0.45, 0.55]\nVAL_SCORE: 0.123918\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.123918
+    }
+  ]
+}

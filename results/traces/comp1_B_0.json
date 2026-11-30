@@ -1,0 +1,41 @@
+{
+  "rounds": 6,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "CV fold scores: [0.8531 0.8112 0.7746 0.8662 0.8944]\nVAL_SCORE: 0.839909\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.839909
+    },
+    {
+      "run_ok": true,
+      "output": "CV fold scores: [0.8462 0.7762 0.7887 0.8521 0.8873]\nVAL_SCORE: 0.830109\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.830109
+    },
+    {
+      "run_ok": true,
+      "output": "Best config (depth, min_leaf, max_features): (8, 1, 'sqrt')\nVAL_SCORE: 0.841298\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.841298
+    },
+    {
+      "run_ok": true,
+      "output": "Best RF config (depth, min_leaf, max_features): (8, 1, 'sqrt'), CV acc 0.841298\nOOF accuracy -> RF: 0.841292, ET: 0.832865, blend: 0.841292\nSelected: rf\nVAL_SCORE: 0.841292\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.841292
+    },
+    {
+      "run_ok": true,
+      "output": "Best RF config (depth, min_leaf, max_features): (8, 1, 'sqrt'), CV acc 0.841298\nOOF accuracy -> RF: 0.841292, LR: 0.813202, blend: 0.824438\nSelected: rf\nVAL_SCORE: 0.841292\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.841292
+    },
+    {
+      "run_ok": true,
+      "output": "Best RF config (depth, min_leaf, max_features): (8, 1, 'sqrt')\nVAL_SCORE: 0.841298\nWrote submission.csv with 179 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.841298
+    }
+  ]
+}

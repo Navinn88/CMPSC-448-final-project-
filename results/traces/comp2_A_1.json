@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "hgb CV accuracy: 0.8056 (+/- 0.0055)\nrf CV accuracy: 0.8039 (+/- 0.0096)\nBest model: hgb\nVAL_SCORE: 0.805579\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "rounds": 7,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "CV fold accuracies: [0.803  0.7965 0.8052 0.8181 0.7986]\nVAL_SCORE: 0.80428\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.80428
+    },
+    {
+      "run_ok": true,
+      "output": "CV fold accuracies: [0.8052 0.7944 0.7994 0.8196 0.7986]\nVAL_SCORE: 0.80342\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.80342
+    },
+    {
+      "run_ok": true,
+      "output": "CV fold accuracies (ensemble): [0.8095 0.798  0.7987 0.821  0.7942]\nCV fold accuracies (HGB only): [0.803  0.7965 0.8052 0.8181 0.7986]\nHGB-only mean: 0.80428\nVAL_SCORE: 0.80428\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.80428
+    },
+    {
+      "run_ok": true,
+      "output": "CV fold accuracies: [0.7987 0.8095 0.7958 0.8109 0.782 ]\nVAL_SCORE: 0.79939\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.79939
+    },
+    {
+      "run_ok": true,
+      "output": "config {'learning_rate': 0.05, 'max_iter': 300, 'max_leaf_nodes': 31, 'min_samples_leaf': 20, 'l2_regularization': 0.1} CV mean: 0.80428 [0.803  0.7965 0.8052 0.8181 0.7986]\nconfig {'learning_rate': 0.03, 'max_iter': 400, 'max_leaf_nodes': 15, 'min_samples_leaf': 30, 'l2_regularization': 1.0} CV mean: 0.80817 [0.8095 0.8095 0.8081 0.8203 0.7935]\nconfig {'learning_rate': 0.02, 'max_iter': 500, 'max_leaf_nodes': 24, 'min_samples_leaf': 40, 'l2_regularization': 2.0} CV mean: 0.80644 [0.8088 0.803  0.8052 0.8174 0.7978]\nBest config: {'learning_rate': 0.03, 'max_iter': 400, 'max_leaf_nodes': 15, 'min_samples_leaf': 30, 'l2_regularization': 1.0}\nVAL_SCORE: 0.80817\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.80817
+    },
+    {
+      "run_ok": true,
+      "output": "config {'learning_rate': 0.03, 'max_iter': 400, 'max_leaf_nodes': 15, 'min_samples_leaf': 30, 'l2_regularization': 1.0} CV mean: 0.80817 [0.8095 0.8095 0.8081 0.8203 0.7935]\nconfig {'learning_rate': 0.03, 'max_iter': 400, 'max_leaf_nodes': 7, 'min_samples_leaf': 30, 'l2_regularization': 1.0} CV mean: 0.80702 [0.8109 0.8124 0.8009 0.8145 0.7964]\nconfig {'learning_rate': 0.03, 'max_iter': 300, 'max_leaf_nodes': 15, 'min_samples_leaf': 50, 'l2_regularization': 2.0} CV mean: 0.80831 [0.8081 0.8138 0.8073 0.8181 0.7942]\nconfig {'learning_rate': 0.02, 'max_iter': 600, 'max_leaf_nodes': 10, 'min_samples_leaf': 40, 'l2_regularization': 1.5} CV mean: 0.80888 [0.8167 0.8152 0.8059 0.816  0.7906]\nconfig {'learning_rate': 0.03, 'max_iter': 250, 'max_leaf_nodes': 12, 'min_samples_leaf': 30, 'l2_regularization': 1.0} CV mean: 0.80888 [0.8116 0.8152 0.8073 0.816  0.7942]\nBest config: {'learning_rate': 0.03, 'max_iter': 250, 'max_leaf_nodes': 12, 'min_samples_leaf': 30, 'l2_regularization': 1.0}\nVAL_SCORE: 0.80888\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.80888
+    },
+    {
+      "run_ok": true,
+      "output": "config {'learning_rate': 0.03, 'max_iter': 400, 'max_leaf_nodes': 15, 'min_samples_leaf': 30, 'l2_regularization': 1.0} CV mean: 0.80817 [0.8095 0.8095 0.8081 0.8203 0.7935]\nconfig {'learning_rate': 0.03, 'max_iter': 400, 'max_leaf_nodes': 7, 'min_samples_leaf': 30, 'l2_regularization': 1.0} CV mean: 0.80702 [0.8109 0.8124 0.8009 0.8145 0.7964]\nconfig {'learning_rate': 0.03, 'max_iter': 300, 'max_leaf_nodes': 15, 'min_samples_leaf': 50, 'l2_regularization': 2.0} CV mean: 0.80831 [0.8081 0.8138 0.8073 0.8181 0.7942]\nconfig {'learning_rate': 0.02, 'max_iter': 600, 'max_leaf_nodes': 10, 'min_samples_leaf': 40, 'l2_regularization': 1.5} CV mean: 0.80888 [0.8167 0.8152 0.8059 0.816  0.7906]\nconfig {'learning_rate': 0.03, 'max_iter': 250, 'max_leaf_nodes': 12, 'min_samples_leaf': 30, 'l2_regularization': 1.0} CV mean: 0.80888 [0.8116 0.8152 0.8073 0.816  0.7942]\nBest config: {'learning_rate': 0.03, 'max_iter': 250, 'max_leaf_nodes': 12, 'min_samples_leaf': 30, 'l2_regularization': 1.0}\nVAL_SCORE: 0.80888\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.80888
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "logreg: CV accuracy = 0.8090 (+/- 0.0506)\nrf: CV accuracy = 0.8259 (+/- 0.0448)\net: CV accuracy = 0.8329 (+/- 0.0430)\ngb: CV accuracy = 0.8315 (+/- 0.0506)\nensemble: CV accuracy = 0.8357 (+/- 0.0451)\nBest model: ensemble\nVAL_SCORE: 0.835714\nsubmission.csv written with 179 rows",
+      "format": "Submission format OK."
+    }
+  ]
+}

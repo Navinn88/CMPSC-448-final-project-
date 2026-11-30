@@ -1,0 +1,47 @@
+{
+  "rounds": 7,
+  "log": [
+    {
+      "run_ok": false,
+      "output": "Traceback (most recent call last):\n  File \"C:\\Users\\Harve\\Desktop\\CMPSC 448\\Final Project\\ma_kaggle\\runs\\comp2\\B_2\\solution.py\", line 72, in <module>\n    y = y_all[tr_mask].astype(int).values\n        ~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\generic.py\", line 6643, in astype\n    new_data = self._mgr.astype(dtype=dtype, copy=copy, errors=errors)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\internals\\managers.py\", line 430, in astype\n    return self.apply(\n           ~~~~~~~~~~^\n        \"astype\",\n        ^^^^^^^^^\n    ...<3 lines>...\n        using_cow=using_copy_on_write(),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\internals\\managers.py\", line 363, in apply\n    applied = getattr(b, f)(**kwargs)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\internals\\blocks.py\", line 758, in astype\n    new_values = astype_array_safe(values, dtype, copy=copy, errors=errors)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\dtypes\\astype.py\", line 237, in astype_array_safe\n    new_values = astype_array(values, dtype, copy=copy)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\dtypes\\astype.py\", line 182, in astype_array\n    values = _astype_nansafe(values, dtype, copy=copy)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\dtypes\\astype.py\", line 101, in _astype_nansafe\n    return _astype_float_to_int_nansafe(arr, dtype, copy)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\pandas\\core\\dtypes\\astype.py\", line 145, in _astype_float_to_int_nansafe\n    raise IntCastingNaNError(\n        \"Cannot convert non-finite values (NA or inf) to integer\"\n    )\npandas.errors.IntCastingNaNError: Cannot convert non-finite values (NA or inf) to integer",
+      "format": "submission.csv was not created.",
+      "val_score": null
+    },
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.7958 0.8052 0.8045 0.7944 0.8094]\nVAL_SCORE: 0.801842\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.801842
+    },
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8081 0.8131 0.8073 0.8001 0.8094]\nVAL_SCORE: 0.807593\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.807593
+    },
+    {
+      "run_ok": true,
+      "output": "Best HGB params: {'min_samples_leaf': 40, 'max_leaf_nodes': 31, 'max_iter': 250, 'max_features': 0.8, 'learning_rate': 0.03, 'l2_regularization': 10.0}\nCV accuracy per fold: [0.8081 0.8131 0.8088 0.8016 0.8094]\nVAL_SCORE: 0.808168\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.808168
+    },
+    {
+      "run_ok": false,
+      "output": "Best HGB params: {'min_samples_leaf': 40, 'max_leaf_nodes': 31, 'max_iter': 250, 'max_features': 0.8, 'learning_rate': 0.03, 'l2_regularization': 10.0}\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Harve\\Desktop\\CMPSC 448\\Final Project\\ma_kaggle\\runs\\comp2\\B_2\\solution.py\", line 120, in <module>\n    scores = cross_val_score(model, X, y, cv=cv, scoring=\"accuracy\")\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\_param_validation.py\", line 216, in wrapper\n    return func(*args, **kwargs)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\model_selection\\_validation.py\", line 684, in cross_val_score\n    cv_results = cross_validate(\n        estimator=estimator,\n    ...<9 lines>...\n        error_score=error_score,\n    )\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\_param_validation.py\", line 216, in wrapper\n    return func(*args, **kwargs)\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Pytho\n...[truncated]...\nga\"],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\validation.py\", line 2961, in validate_data\n    X, y = check_X_y(X, y, **check_params)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\validation.py\", line 1370, in check_X_y\n    X = check_array(\n        X,\n    ...<12 lines>...\n        input_name=\"X\",\n    )\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\validation.py\", line 1107, in check_array\n    _assert_all_finite(\n    ~~~~~~~~~~~~~~~~~~^\n        array,\n        ^^^^^^\n    ...<2 lines>...\n        allow_nan=ensure_all_finite == \"allow-nan\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\validation.py\", line 120, in _assert_all_finite\n    _assert_all_finite_element_wise(\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        X,\n        ^^\n    ...<4 lines>...\n        input_name=input_name,\n        ^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Harve\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\validation.py\", line 169, in _assert_all_finite_element_wise\n    raise ValueError(msg_err)\nValueError: Input X contains NaN.\nLogisticRegression does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values",
+      "format": "submission.csv was not created.",
+      "val_score": null
+    },
+    {
+      "run_ok": true,
+      "output": "Best HGB params: {'min_samples_leaf': 20, 'max_leaf_nodes': 15, 'max_iter': 150, 'max_features': 0.5, 'learning_rate': 0.08, 'l2_regularization': 10.0}\nCV accuracy per fold: [0.8073 0.8138 0.816  0.803  0.8094]\nVAL_SCORE: 0.809894\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.809894
+    },
+    {
+      "run_ok": true,
+      "output": "Best HGB params: {'min_samples_leaf': 20, 'max_leaf_nodes': 15, 'max_iter': 150, 'max_features': 0.5, 'learning_rate': 0.08, 'l2_regularization': 10.0}\nCV accuracy per fold: [0.8073 0.8138 0.816  0.803  0.8094]\nVAL_SCORE: 0.809894\nWrote submission.csv with 1739 rows",
+      "format": "Submission format OK.",
+      "val_score": 0.809894
+    }
+  ]
+}

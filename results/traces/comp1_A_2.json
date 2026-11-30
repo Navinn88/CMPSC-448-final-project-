@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "CV accuracy per fold: [0.8462, 0.8322, 0.838, 0.7676, 0.831]\nVAL_SCORE: 0.822988\nsubmission.csv written with 179 rows",
+      "format": "Submission format OK."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "random_forest: CV accuracy = 0.8118 (+/- 0.0130)\ngradient_boosting: CV accuracy = 0.8287 (+/- 0.0192)\nlogistic: CV accuracy = 0.8189 (+/- 0.0228)\nensemble: CV accuracy = 0.8273 (+/- 0.0236)\nBest model: gradient_boosting\nVAL_SCORE: 0.828701\nsubmission.csv written with 179 rows",
+      "format": "Submission format OK."
+    }
+  ]
+}

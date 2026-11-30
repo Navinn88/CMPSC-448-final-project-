@@ -1,0 +1,47 @@
+{
+  "rounds": 7,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "Fold RMSLE: [0.13321 0.13382 0.12632 0.10585 0.13631]\nVAL_SCORE: 0.127101\nWrote submission.csv with 292 rows in 79.2s",
+      "format": "Submission format OK.",
+      "val_score": 0.127101
+    },
+    {
+      "run_ok": true,
+      "output": "Fold RMSLE: [0.131   0.13589 0.1256  0.10736 0.13321]\nVAL_SCORE: 0.126612\nWrote submission.csv with 292 rows in 80.2s",
+      "format": "Submission format OK.",
+      "val_score": 0.126612
+    },
+    {
+      "run_ok": true,
+      "output": "Fold RMSLE: [0.13354 0.13074 0.12623 0.10947 0.13455]\nVAL_SCORE: 0.126906\nWrote submission.csv with 292 rows in 85.7s",
+      "format": "Submission format OK.",
+      "val_score": 0.126906
+    },
+    {
+      "run_ok": true,
+      "output": "Fold RMSLE: [0.13217 0.13914 0.1254  0.10795 0.13182]\nVAL_SCORE: 0.127296\nWrote submission.csv with 292 rows in 43.0s",
+      "format": "Submission format OK.",
+      "val_score": 0.127296
+    },
+    {
+      "run_ok": true,
+      "output": "Fold RMSLE: [0.13076 0.13946 0.12609 0.10762 0.13332]\nVAL_SCORE: 0.127450\nWrote submission.csv with 292 rows in 87.5s",
+      "format": "Submission format OK.",
+      "val_score": 0.12745
+    },
+    {
+      "run_ok": true,
+      "output": "Fold RMSLE: [0.131   0.13589 0.1256  0.10736 0.13321]\nVAL_SCORE: 0.126612\nWrote submission.csv with 292 rows in 78.9s",
+      "format": "Submission format OK.",
+      "val_score": 0.126612
+    },
+    {
+      "run_ok": true,
+      "output": "Fold RMSLE: [0.131   0.13589 0.1256  0.10736 0.13321]\nVAL_SCORE: 0.126612\nWrote submission.csv with 292 rows in 78.5s",
+      "format": "Submission format OK.",
+      "val_score": 0.126612
+    }
+  ]
+}

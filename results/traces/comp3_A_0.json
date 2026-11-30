@@ -1,0 +1,10 @@
+{
+  "rounds": 1,
+  "log": [
+    {
+      "run_ok": true,
+      "output": "GBR holdout RMSLE: 0.13586\nRidge holdout RMSLE: 0.14578\nEnsemble holdout RMSLE: 0.13320\nVAL_SCORE: 0.13320\nsubmission.csv written with 292 rows",
+      "format": "Submission format OK."
+    }
+  ]
+}
